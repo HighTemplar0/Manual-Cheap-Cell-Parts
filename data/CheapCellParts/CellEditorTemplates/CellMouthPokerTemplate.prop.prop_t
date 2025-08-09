@@ -1,0 +1,46 @@
+key parent CellEditorTemplates!CellMouthTemplate
+string16 description "Proboscis"
+keys associatedPartUnlocks
+	creature_rigblock~!ce_mouth_radial_omnivore_01
+	creature_rigblock~!ce_mouth_amphibian_omnivore_01
+	creature_rigblock~!ce_mouth_primate_omnivore_01
+	creature_rigblock~!ce_mouth_beak_carnivore_01
+	creature_rigblock~!limb_assembly_x_leg_09
+	creature_rigblock~!limb_assembly_x_leg_11
+	creature_rigblock~!limb_assembly_x_leg_01
+	creature_rigblock~!limb_assembly_x_arm_02
+end
+keys associatedRandomPartUnlocks3
+	creature_rigblock~!ce_weapon_range_liquid_01
+	creature_rigblock~!ce_weapon_range_solid_01
+	creature_rigblock~!ce_weapon_antler_01-symmetric
+	creature_rigblock~!ce_weapon_slasher_01-symmetric
+	creature_rigblock~!ce_weapon_club_01
+	creature_rigblock~!ce_weapon_horn_01-symmetric
+end
+keys associatedRandomPartUnlocks4
+	creature_rigblock~!ce_details_armor_01
+	creature_rigblock~!ce_details_armor_05
+end
+keys associatedRandomPartUnlocks5
+	creature_rigblock~!ce_details_bump_01
+	creature_rigblock~!ce_details_playful_01
+	creature_rigblock~!ce_details_crystal_01
+	creature_rigblock~!ce_details_feather_01
+	creature_rigblock~!ce_details_flora_01
+	creature_rigblock~!ce_details_hair_01-symmetric
+end
+texts blockName
+	(CellRigblocks!0xdf200567) "Proboscis (PLACEHOLDER)"
+end
+key iconLarge PartUnlockUI!CLGpoker.png
+key iconSmall PartUnlockUI!CLGpokerSM.png
+key itemNotUnlockableIcon icon-diet-no-omni2
+int32 modelCapabilityCellMouth 1
+int32 modelCapabilityCellPoker 2
+int32 modelPrice 15
+float modelReplaceSnapDelta 0.9
+key modelRigBlockType cell!mouth.poker
+int32 numPartsToRandomlyUnlock3 1
+int32 numPartsToRandomlyUnlock4 1
+int32 numPartsToRandomlyUnlock5 1

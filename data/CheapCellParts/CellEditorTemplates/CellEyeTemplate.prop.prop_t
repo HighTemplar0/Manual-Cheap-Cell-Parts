@@ -1,0 +1,24 @@
+key parent CellEditorTemplates!CellRigblockTemplate
+string16 description "unknown cell eye"
+int32 modelCapabilityEye 1
+int32 modelCapabilitySense 1
+keys modelHandleKeys
+	DeformAxisLeft
+	DeformAxisForward
+	DeformAxisUp
+end
+keys modelHandlePlacementTypesTemplate
+	DeformAxisLeft!PreserveOrientation
+	DeformAxisForward!PreserveOrientation
+	DeformAxisUp!PreserveOrientation
+end
+string8s modelHandleStretchSounds
+	"creature_x"
+	"creature_y"
+	"creature_z"
+end
+bool modelOrientToSurfaces true
+key modelPinningType PinningGeometry!PinningNormal
+int32 modelPrice 1
+key modelRigBlockType cell!eye
+float modelSellBackFactor 1

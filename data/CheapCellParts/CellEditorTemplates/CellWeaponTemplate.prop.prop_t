@@ -1,0 +1,24 @@
+key parent CellEditorTemplates!CellRigblockTemplate
+string16 description "unknown cell weapon"
+keys modelHandleKeys
+	DeformAxisLeft
+	DeformAxisForward
+	DeformAxisUp
+end
+keys modelHandlePlacementTypesTemplate
+	DeformAxisLeft!PreserveOrientation
+	DeformAxisForward!PreserveOrientation
+	DeformAxisUp!PreserveOrientation
+end
+string8s modelHandleStretchSounds
+	"creature_x"
+	"creature_y"
+	"creature_z"
+end
+bool modelOrientToSurfaces true
+key modelPinningType PinningGeometry!PinningNormal
+key modelRigBlockType cell!weapon
+keys modelTypesToSnapReplace
+	cell!mouth
+	cell!weapon
+end

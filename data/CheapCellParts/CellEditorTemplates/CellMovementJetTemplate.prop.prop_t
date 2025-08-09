@@ -1,0 +1,37 @@
+key parent CellEditorTemplates!CellMovementTemplate
+string16 description "Jet"
+keys associatedPartUnlocks
+	creature_rigblock~!ce_movement_fin_ventral_01-symmetric
+	creature_rigblock~!ce_movement_dino_01-symmetric
+	creature_rigblock~!ce_grasper_dino_01-symmetric
+	creature_rigblock~!ce_movement_paw_01-symmetric
+	creature_rigblock~!ce_grasper_paw_01-symmetric
+	creature_rigblock~!ce_movement_hoof_01
+	creature_rigblock~!ce_movement_fin_ventral_01-symmetric
+	creature_rigblock~!limb_assembly_x_leg_01
+	creature_rigblock~!limb_assembly_x_arm_02
+	creature_rigblock~!limb_assembly_x_leg_09
+	creature_rigblock~!limb_assembly_x_leg_11
+end
+keys associatedRandomPartUnlocks2
+	creature_rigblock~!ce_details_wing_01-symmetric
+	creature_rigblock~!ce_details_feather_01
+end
+keys associatedRandomPartUnlocks5
+	creature_rigblock~!limb_assembly_x_arm_08
+	creature_rigblock~!limb_assembly_x_arm_01
+end
+texts blockName
+	(CellRigblocks!0xd4dc4add) "Jet (PLACEHOLDER)"
+end
+key iconLarge PartUnlockUI!CLGjet.png
+key iconSmall PartUnlockUI!CLGjetSM.png
+int32 modelCapabilityCellGameSpeed 2
+int32 modelCapabilityCellJet 1
+int32 modelCapabilityCellMovement 3
+int32 modelPrice 15
+key modelRigBlockType cell!movement.jet
+vector3 modelSwatchRotation (0, 0, 90)
+float modelSymmetrySnapDelta 0.1
+int32 numPartsToRandomlyUnlock2 1
+int32 numPartsToRandomlyUnlock5 2

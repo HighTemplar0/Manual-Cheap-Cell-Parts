@@ -1,0 +1,36 @@
+key parent CellEditorTemplates!CellMovementTemplate
+string16 description "Cilia"
+keys associatedPartUnlocks
+	creature_rigblock~!ce_details_wing_01-symmetric
+	creature_rigblock~!ce_movement_amphibian_01-symmetric
+	creature_rigblock~!ce_grasper_amphibian_01-symmetric
+	creature_rigblock~!ce_movement_insect_01-symmetric
+	creature_rigblock~!ce_grasper_insect_01
+	creature_rigblock~!ce_movement_bird_01-symmetric
+	creature_rigblock~!ce_grasper_bird_01-symmetric
+	creature_rigblock~!limb_assembly_x_arm_08
+	creature_rigblock~!limb_assembly_x_leg_09
+	creature_rigblock~!limb_assembly_x_leg_11
+	creature_rigblock~!limb_assembly_x_leg_01
+end
+keys associatedRandomPartUnlocks2
+	creature_rigblock~!ce_movement_fin_ventral_01-symmetric
+	creature_rigblock~!ce_details_feather_01
+end
+keys associatedRandomPartUnlocks5
+	creature_rigblock~!limb_assembly_x_arm_01
+	creature_rigblock~!limb_assembly_x_arm_02
+end
+texts blockName
+	(CellRigblocks!0x892f8692) "Cilia (PLACEHOLDER)"
+end
+key iconLarge PartUnlockUI!CLGcilia.png
+key iconSmall PartUnlockUI!CLGciliaSM.png
+int32 modelCapabilityCellCilia 1
+int32 modelCapabilityCellGameSpeed 1
+int32 modelCapabilityCellMovement 2
+int32 modelPrice 10
+key modelRigBlockType cell!movement.cilia
+vector3 modelSwatchRotation (0, 180, 0)
+int32 numPartsToRandomlyUnlock2 1
+int32 numPartsToRandomlyUnlock5 2

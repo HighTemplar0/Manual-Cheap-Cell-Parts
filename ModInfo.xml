@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<mod description="A mod to make cell parts during the cell stage 5-10 DNA cheaper" displayName="CheapCellParts" dllsBuild="$SPOREMOD_DLLS_BUILD" githubUrl="https://github.com/HighTemplar0/CheapCellParts" hasCustomInstaller="false" installerSystemVersion="1.0.1.2" isExperimental="$SPOREMOD_EXPERIMENTAL" unique="CheapCellParts" websiteUrl="https://github.com/HighTemplar0/CheapCellParts">
+  <prerequisite game="GalacticAdventures">CheapCellParts.package</prerequisite>
+</mod>

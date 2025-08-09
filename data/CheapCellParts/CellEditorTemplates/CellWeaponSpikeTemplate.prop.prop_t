@@ -1,0 +1,18 @@
+key parent CellEditorTemplates!CellWeaponTemplate
+string16 description "Spike"
+keys associatedPartUnlocks
+	creature_rigblock~!ce_weapon_horn_01-symmetric
+	creature_rigblock~!ce_weapon_antler_01-symmetric
+end
+texts blockName
+	(CellRigblocks!0x7474bd1f) "Spike (PLACEHOLDER)"
+end
+key iconLarge PartUnlockUI!CLGspike.png
+key iconSmall PartUnlockUI!CLGspikeSM.png
+int32 modelCapabilityCellSpike 1
+int32 modelCapabilityCellWeapon 1
+int32 modelPrice 5
+float modelReplaceSnapDelta 0.7
+key modelRigBlockType cell!weapon.spike
+vector3 modelSwatchRotation (0, 0, -90)
+float modelSymmetrySnapDelta 0.1

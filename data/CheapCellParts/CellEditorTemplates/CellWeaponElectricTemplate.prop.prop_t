@@ -1,0 +1,23 @@
+key parent CellEditorTemplates!CellWeaponTemplate
+string16 description "Electric"
+keys associatedPartUnlocks
+	creature_rigblock~!ce_details_bump_01
+end
+keys associatedRandomPartUnlocks2
+	creature_rigblock~!ce_details_crystal_01
+	creature_rigblock~!ce_details_flora_01
+	creature_rigblock~!ce_details_hair_01-symmetric
+	creature_rigblock~!ce_details_playful_01
+end
+texts blockName
+	(CellRigblocks!0xb264049e) "Electric (PLACEHOLDER)"
+end
+key iconLarge PartUnlockUI!CLGelectrical.png
+key iconSmall PartUnlockUI!CLGelectricalSM.png
+int32 modelCapabilityCellElectric 1
+int32 modelCapabilityCellWeapon 1
+int32 modelPrice 15
+key modelRigBlockType cell!weapon.electric
+vector3 modelSwatchRotation (0, 0, 90)
+float modelSymmetrySnapDelta 0.1
+int32 numPartsToRandomlyUnlock2 1

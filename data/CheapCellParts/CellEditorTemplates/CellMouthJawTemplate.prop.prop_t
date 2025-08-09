@@ -1,0 +1,39 @@
+key parent CellEditorTemplates!CellMouthTemplate
+string16 description "Jaw"
+keys associatedPartUnlocks
+	creature_rigblock~!ce_mouth_mandible_carnivore_01
+	creature_rigblock~!ce_mouth_fish_carnivore_01
+	creature_rigblock~!ce_mouth_jaw_carnivore_01
+	creature_rigblock~!ce_mouth_radial_omnivore_01
+	creature_rigblock~!ce_mouth_amphibian_omnivore_01
+	creature_rigblock~!ce_mouth_primate_omnivore_01
+	creature_rigblock~!ce_mouth_beak_carnivore_01
+	creature_rigblock~!limb_assembly_x_leg_09
+	creature_rigblock~!limb_assembly_x_leg_11
+	creature_rigblock~!limb_assembly_x_leg_01
+	creature_rigblock~!limb_assembly_x_arm_08
+end
+keys associatedRandomPartUnlocks3
+	creature_rigblock~!ce_weapon_range_liquid_01
+	creature_rigblock~!ce_weapon_antler_01-symmetric
+	creature_rigblock~!ce_weapon_slasher_01-symmetric
+	creature_rigblock~!ce_weapon_club_01
+	creature_rigblock~!ce_weapon_horn_01-symmetric
+	creature_rigblock~!ce_weapon_range_solid_01
+end
+keys associatedRandomPartUnlocks4
+	creature_rigblock~!ce_details_armor_01
+	creature_rigblock~!ce_details_armor_05
+end
+texts blockName
+	(CellRigblocks!0x7f7ca7fa) "Jaw (PLACEHOLDER)"
+end
+key iconLarge PartUnlockUI!CLGjaw.png
+key iconSmall PartUnlockUI!CLGjawSM.png
+key itemNotUnlockableIcon icon-diet-no-carni
+int32 modelCapabilityCellJaw 2
+int32 modelCapabilityCellMouth 1
+int32 modelPrice 10
+key modelRigBlockType cell!mouth.jaw
+int32 numPartsToRandomlyUnlock3 2
+int32 numPartsToRandomlyUnlock4 1

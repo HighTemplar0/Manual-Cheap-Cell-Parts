@@ -1,0 +1,17 @@
+key parent CellEditorTemplates!CellWeaponTemplate
+string16 description "Chemical"
+keys associatedPartUnlocks
+	creature_rigblock~!ce_weapon_range_liquid_01
+	creature_rigblock~!ce_weapon_range_solid_01
+end
+texts blockName
+	(CellRigblocks!0xde4e49ef) "Chemical (PLACEHOLDER)"
+end
+key iconLarge PartUnlockUI!CLGchemical.png
+key iconSmall PartUnlockUI!CLGchemicalSM.png
+int32 modelCapabilityCellPoison 1
+int32 modelCapabilityCellWeapon 1
+int32 modelPrice 10
+key modelRigBlockType cell!weapon.chemical
+vector3 modelSwatchRotation (0, 0, 90)
+float modelSymmetrySnapDelta 0.1
